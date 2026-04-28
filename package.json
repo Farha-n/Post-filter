@@ -1,0 +1,17 @@
+{
+  "name": "cyberjoar-infrastructure-monitor",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:backend": "npm --workspace backend run dev",
+    "dev:frontend": "npm --workspace frontend run dev",
+    "start:backend": "npm --workspace backend run start",
+    "start:frontend": "npm --workspace frontend run start",
+    "lint": "npm --workspace frontend run lint"
+  }
+}
+
